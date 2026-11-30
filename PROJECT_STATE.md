@@ -13,3 +13,7 @@
 3. Keep large audio data separate from editable code. Never dump samples.js or embedded Base64 into chat; use metadata, bounded snippets of code, or local scripts with summary-only output.
 4. Check manifest icons and GitHub Pages deployment. Update cache version whenever assets change.
 5. Update this document after every meaningful change, recording tests and unresolved issues.
+
+## Audio diagnostic update
+- Verified samples.js blob contains valid JSON with all 88 nonempty sample strings; audio decoding/playback not yet tested on iPhone.
+- Audio activation now awaits AudioContext.resume(); sound button plays a C4 test and reports errors. Cache bumped to v3. Await device test.
